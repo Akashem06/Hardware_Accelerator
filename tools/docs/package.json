@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Pinned TerosHDL documenter CLI used by make docs",
+  "dependencies": {
+    "teroshdl": "2.0.3"
+  }
+}

@@ -1,0 +1,31 @@
+# @file   Doxyfile
+#
+#  @brief  Doxygen config for the combined docs site (make docs)
+#
+#  @date   2026-12-10
+#  @author Aryan Kashem
+#
+#  @details Only overrides are listed; everything else is the Doxygen default. RTL pages come from
+#           the TerosHDL documenter, which make docs runs first into build/docs/rtl.
+
+PROJECT_NAME           = "Hardware Accelerator"
+PROJECT_BRIEF          = "W8A16 FPGA inference engine for real-time control loops"
+OUTPUT_DIRECTORY       = build/docs
+GENERATE_LATEX         = NO
+GENERATE_TREEVIEW      = YES
+QUIET                  = YES
+WARN_IF_UNDOCUMENTED   = NO
+EXTRACT_ALL            = YES
+
+INPUT                  = README.md \
+                         docs \
+                         build/docs/rtl \
+                         test/hardware_test.h \
+                         compiler/accelc
+FILE_PATTERNS          = *.md *.h *.cc *.py
+RECURSIVE              = YES
+EXCLUDE_PATTERNS       = */.venv/* */node_modules/*
+USE_MDFILE_AS_MAINPAGE = README.md
+IMAGE_PATH             = build/docs/rtl/doc_internal docs
+
+HAVE_DOT               = YES

@@ -1,0 +1,26 @@
+# @file   pyproject.toml
+#
+#  @brief  Package definition for accelc, the model compiler for the accelerator
+#
+#  @date   2026-12-10
+#  @author Aryan Kashem
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "accelc"
+version = "0.0.1"
+description = "Compiles quantized PyTorch or ONNX models into .accel files for the FPGA accelerator"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+accelc = "accelc.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["accelc*"]

@@ -2,3 +2,14 @@ dump.vcd
 build*
 __pycache__/
 .vscode/
+
+# Claude Code
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.mcp.json
+
+# Tooling
+node_modules/
+.venv/
+*.egg-info/

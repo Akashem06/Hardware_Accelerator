@@ -31,6 +31,8 @@ class shifterTest : public HardwareTestBase {
     all_passed &= test_case_7();
     all_passed &= test_case_8();
 
+    std::cout << "\nFinal Result: " << (all_passed ? "ALL TESTS PASSED" : "SOME TESTS FAILED")
+              << std::endl;
     return all_passed;
   }
 
